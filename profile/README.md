@@ -345,7 +345,7 @@ O Florável foi desenvolvido por uma equipe de oito integrantes durante a jornad
 
 ---
 
-## Agradecimentos
+[## Agradecimentos
 
 Mais do que um projeto de tecnologia, o **Florável** marcou um dos momentos mais especiais da nossa trajetória no **Instituto PROA**.
 
@@ -361,6 +361,9 @@ Mais do que um projeto de tecnologia, o **Florável** marcou um dos momentos mai
 - **Aurora** *(Professora de Comunicação)* — obrigado pelo cuidado com nossos currículos e por nos ensinar a comunicar nossa história com verdade.
 - **Cláudia** *(Professora de Projeto)* — obrigado pela condução humana e organizada durante toda a jornada até a entrega final no Demo Day.
 - **Bigode** *(Mentor)* — obrigado pelas diversas calls e dicas que foram extremamente importante para a construção do projeto e forma como moldamos ele.
+- **Vanessa** *(Mentora)* — agradecemos pelo tempo, dedicação e atenção em cada mentoria. Seus feedbacks, orientações e sua visão foram essenciais
+  
+(https://linktr.ee/floraveloficial)
 <p align="center">
   <em>Levaremos o aprendizado e o orgulho de ter vivido essa jornada no Instituto PROA para toda a vida.</em>
 </p>
@@ -368,5 +371,5 @@ Mais do que um projeto de tecnologia, o **Florável** marcou um dos momentos mai
 ---
 
 <p align="center">
-  **Florável — Para que nenhuma mãe floresça sozinha.**
+  **<b>Florável — Para que nenhuma mãe floresça sozinha.</b>**
 </p>
