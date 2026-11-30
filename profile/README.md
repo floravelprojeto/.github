@@ -1,4 +1,4 @@
-# 🌸 Florável
+# Florável
 
 <p align="center">
   <img src="./docs/logo.png" alt="Logo Florável" height="68" />
@@ -22,24 +22,24 @@
 
 ---
 
-## 📑 Índice
+## Índice
 
-1. [🌐 Sobre o Projeto](#-sobre-o-projeto)
-2. [🧭 Missão, Visão e Valores](#-missão-visão-e-valores)
-3. [💚 O Problema e os 3 Pilares](#-o-problema-e-os-3-pilares)
-4. [🌐 Portais e Funcionalidades](#-portais-e-funcionalidades)
-5. [⚙️ Arquitetura e Funcionamento](#️-arquitetura-e-funcionamento)
-6. [🎨 Design System e Acessibilidade](#-design-system-e-acessibilidade)
-7. [🛠️ Stack Tecnológica](#️-stack-tecnológica)
-8. [☁️ Infraestrutura e Deploy](#️-infraestrutura-e-deploy)
-9. [📁 Estrutura do Projeto](#-estrutura-do-projeto)
-10. [🚀 Execução Local e Testes](#-execução-local-e-testes)
-11. [👥 Equipe Florável](#-equipe-florável)
-12. [🙏 Agradecimentos](#-agradecimentos)
+1. [Sobre o Projeto](#-sobre-o-projeto)
+2. [Missão, Visão e Valores](#-missão-visão-e-valores)
+3. [O Problema e os 3 Pilares](#-o-problema-e-os-3-pilares)
+4. [Portais e Funcionalidades](#-portais-e-funcionalidades)
+5. [Arquitetura e Funcionamento](#️-arquitetura-e-funcionamento)
+6. [Design System e Acessibilidade](#-design-system-e-acessibilidade)
+7. [Stack Tecnológica](#️-stack-tecnológica)
+8. [Infraestrutura e Deploy](#️-infraestrutura-e-deploy)
+9. [Estrutura do Projeto](#-estrutura-do-projeto)
+10. [Execução Local e Testes](#-execução-local-e-testes)
+11. [Equipe Florável](#-equipe-florável)
+12. [Agradecimentos](#-agradecimentos)
 
 ---
 
-## 🌸 Sobre o Projeto
+## Sobre o Projeto
 
 O **Florável** é uma plataforma digital desenvolvida para oferecer acolhimento, acompanhamento emocional e suporte às mulheres durante a gestação e o pós-parto.
 
@@ -51,15 +51,15 @@ O projeto reúne aplicações web, Progressive Web Apps (PWA), uma API RESTful e
 
 Desenvolvido em equipe durante a jornada no **Instituto PROA**, o Florável busca utilizar a tecnologia para tornar o cuidado emocional materno mais acessível, seguro e presente.
 
-## 🧭 Missão, Visão e Valores
+## Missão, Visão e Valores
 
-- **🎯 Missão:** Acolher gestantes e puérperas com escuta qualificada, ferramentas acessíveis e conexão segura com psicólogas verificadas pelo CRP.
-- **🔭 Visão:** Tornar o cuidado emocional materno um padrão acessível no Brasil, unindo famílias, especialistas e empresas por meio de iniciativas de impacto social e ESG.
-- **💚 Valores:** Acolhimento sem julgamentos, ética clínica e sigilo (CFP e LGPD), acessibilidade real e transparência.
+- **Missão:** Acolher gestantes e puérperas com escuta qualificada, ferramentas acessíveis e conexão segura com psicólogas verificadas pelo CRP.
+- **Visão:** Tornar o cuidado emocional materno um padrão acessível no Brasil, unindo famílias, especialistas e empresas por meio de iniciativas de impacto social e ESG.
+- **Valores:** Acolhimento sem julgamentos, ética clínica e sigilo (CFP e LGPD), acessibilidade real e transparência.
 
 ---
 
-## 💚 O Problema e os 3 Pilares
+## O Problema e os 3 Pilares
 
 Na gestação e no puerpério, todos olham para o bebê, mas poucas pessoas direcionam a mesma atenção à mãe.
 
@@ -67,37 +67,37 @@ Durante a pesquisa e validação do projeto, identificamos dificuldades relacion
 
 No Instituto PROA, validamos essa necessidade por meio de:
 
-- **👩🏾🍼 150 mães ouvidas:** relataram solidão, medo de julgamento e dificuldades de acesso ao suporte.
-- **🧠 Psicólogos(as) entrevistados:** contribuíram para validar questões relacionadas ao sigilo ético, à atuação profissional e à triagem pela Escala de Edimburgo (EPDS).
+- **150 mães ouvidas:** relataram solidão, medo de julgamento e dificuldades de acesso ao suporte.
+- **Psicólogos(as) entrevistados:** contribuíram para validar questões relacionadas ao sigilo ético, à atuação profissional e à triagem pela Escala de Edimburgo (EPDS).
 
 ### Os 3 pilares do Florável
 
-**🌸 Acolher**
+**Acolher**
 
 Oferecer um espaço seguro, com conteúdos confiáveis, canais de acolhimento e ferramentas de comunicação entre mães e empresas.
 
-**🌿 Perceber**
+**Perceber**
 
 Disponibilizar ferramentas de acompanhamento emocional, como diário, mapa de humor e triagem EPDS, com encaminhamento para os serviços adequados quando necessário.
 
-**🤝 Conectar**
+**Conectar**
 
 Aproximar mães, profissionais de psicologia e comunidades por meio de rodas de conversa, recursos de interação e conexão com psicólogas com registro profissional ativo.
 
 ---
 
-## 🌐 Portais e Funcionalidades
+## Portais e Funcionalidades
 
 O Florável é dividido em quatro ambientes principais, cada um desenvolvido para atender às necessidades de um público específico.
 
 | Portal | Endereço | Descrição |
 | :--- | :--- | :--- |
-| 🌸 Landing e Autenticação | [www.floravel.com.br](https://www.floravel.com.br) | Apresentação da plataforma, login unificado, cadastro e recuperação de senha. |
-| 🤱 Espaço da Mãe | [mae.floravel.com.br](https://mae.floravel.com.br) | Diário emocional, triagem EPDS, rodas de conversa, Clube de Flores e cartas ao RH. |
-| 🩺 Portal do Terapeuta | [psicologo.floravel.com.br](https://psicologo.floravel.com.br) | Agenda, sala ao vivo e gerenciamento das mães atendidas. |
-| 🏢 Dashboard RH | [rh.floravel.com.br](https://rh.floravel.com.br) | Licenças corporativas, cartas das mães e relatórios com proteção de privacidade. |
+| Landing e Autenticação | [www.floravel.com.br](https://www.floravel.com.br) | Apresentação da plataforma, login unificado, cadastro e recuperação de senha. |
+| Espaço da Mãe | [mae.floravel.com.br](https://mae.floravel.com.br) | Diário emocional, triagem EPDS, rodas de conversa, Clube de Flores e cartas ao RH. |
+| Portal do Terapeuta | [psicologo.floravel.com.br](https://psicologo.floravel.com.br) | Agenda, sala ao vivo e gerenciamento das mães atendidas. |
+| Dashboard RH | [rh.floravel.com.br](https://rh.floravel.com.br) | Licenças corporativas, cartas das mães e relatórios com proteção de privacidade. |
 
-### 🤱 Espaço da Mãe
+### Espaço da Mãe
 
 Ambiente desenvolvido para oferecer acolhimento e acompanhamento emocional durante a gestação e o pós-parto.
 
@@ -111,7 +111,7 @@ Principais recursos:
 - Clube de Flores.
 - Cartas direcionadas ao RH.
 
-### 🩺 Portal do Terapeuta
+### Portal do Terapeuta
 
 Ambiente destinado aos profissionais de psicologia, facilitando o acompanhamento e a organização dos atendimentos.
 
@@ -122,7 +122,7 @@ Principais recursos:
 - Sala de atendimento ao vivo.
 - Identificação e validação profissional pelo CRP.
 
-### 🏢 Dashboard RH
+### Dashboard RH
 
 Ambiente corporativo desenvolvido para aproximar as empresas das necessidades das colaboradoras durante a maternidade.
 
@@ -133,7 +133,7 @@ Principais recursos:
 - Relatórios corporativos.
 - Proteção de informações por meio de anonimização e K-Anonimato (K ≥ 5).
 
-### 🌸 Landing Page e Autenticação
+### Landing Page e Autenticação
 
 Porta de entrada da plataforma, responsável pela apresentação institucional e pelo acesso aos diferentes ambientes.
 
@@ -147,7 +147,7 @@ Principais recursos:
 
 ---
 
-## ⚙️ Arquitetura e Funcionamento
+## Arquitetura e Funcionamento
 
 O Florável foi desenvolvido utilizando uma arquitetura composta por aplicações independentes, que compartilham recursos e se comunicam com uma API centralizada.
 
@@ -195,7 +195,7 @@ A API RESTful centraliza as operações necessárias para o funcionamento dos am
 
 ---
 
-## 🎨 Design System e Acessibilidade
+## Design System e Acessibilidade
 
 O projeto utiliza um Design System compartilhado entre os quatro portais, garantindo consistência visual e padronização dos componentes.
 
@@ -237,7 +237,7 @@ O Florável também considera recursos de acessibilidade para tornar a plataform
 
 ---
 
-## 🛠️ Stack Tecnológica
+## Stack Tecnológica
 
 O desenvolvimento do Florável envolveu diferentes tecnologias para construir as interfaces, estruturar o back-end, realizar testes e disponibilizar a plataforma.
 
@@ -297,7 +297,7 @@ O desenvolvimento do Florável envolveu diferentes tecnologias para construir as
 
 ---
 
-## ☁️ Infraestrutura e Deploy
+## Infraestrutura e Deploy
 
 A plataforma foi organizada para disponibilizar seus diferentes ambientes de forma independente, mantendo a comunicação entre as aplicações e o back-end.
 
@@ -312,7 +312,7 @@ A arquitetura também utiliza proxy reverso para encaminhar as requisições das
 
 ---
 
-## 📁 Estrutura do Projeto
+## Estrutura do Projeto
 
 O repositório principal está organizado em um monorepo, reunindo as quatro aplicações e os recursos compartilhados.
 
@@ -351,7 +351,7 @@ O back-end possui um repositório independente:
 
 ---
 
-## 🚀 Execução Local e Testes
+## Execução Local e Testes
 
 Para executar o projeto localmente, é necessário ter instalado:
 
@@ -425,7 +425,7 @@ npm run test:all
 
 ---
 
-## 👥 Equipe Florável
+## Equipe Florável
 
 O Florável foi desenvolvido por uma equipe de oito integrantes durante a jornada no Instituto PROA.
 
@@ -486,7 +486,7 @@ O Florável foi desenvolvido por uma equipe de oito integrantes durante a jornad
 
 ---
 
-## 🙏 Agradecimentos
+## Agradecimentos
 
 Mais do que um projeto de tecnologia, o **Florável** marcou um dos momentos mais especiais da nossa trajetória no **Instituto PROA**.
 
