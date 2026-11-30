@@ -1,4 +1,4 @@
-# <em>Florável</em>
+# Florável
 
 <p align="center">
   <img src="./docs/logo.png" alt="Logo Florável" height="68" />
@@ -9,7 +9,7 @@
 <p align="center">
   <em>“Quando nasce um bebê, todos os olhares se voltam para ele. Mas quem olha para a mãe?”</em>
 
-  <em>Plataforma web e PWA de acolhimento perinatal e impacto corporativo ESG, desenvolvida no **Instituto PROA**.</em>
+  Plataforma web e PWA de acolhimento perinatal e impacto corporativo ESG, desenvolvida no **Instituto PROA**.
 </p>
 
 <p align="center">
