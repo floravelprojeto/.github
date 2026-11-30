@@ -345,7 +345,7 @@ O Florável foi desenvolvido por uma equipe de oito integrantes durante a jornad
 
 ---
 
-[## Agradecimentos
+## Agradecimentos
 
 Mais do que um projeto de tecnologia, o **Florável** marcou um dos momentos mais especiais da nossa trajetória no **Instituto PROA**.
 
@@ -354,7 +354,7 @@ Mais do que um projeto de tecnologia, o **Florável** marcou um dos momentos mai
 - **Aos 8 integrantes da Florável:** Daniel Expedito, Luiz Gonzaga, Maria Rene, Gabriela Glicelio, Adrielly Soares, Gustavo Kazuhiro, Victor e Gabriel. Obrigado por cada troca, pela dedicação e por acreditarem desde o primeiro dia que poderíamos desenvolver algo com um propósito real.
 - **À Equipe 5 e à Turma 5 de Java:** gratidão a todos os colegas pelas trocas entre equipes, pelas dicas durante o desenvolvimento e por tornarem nossa jornada mais leve e acolhedora.
 
-### Ao Corpo Docente
+## Ao Corpo Docente
 
 - **Gabriel Augusto** *(Professor da Turma 5 de Java)* — obrigado por cada ensinamento, paciência e orientação que nos ajudaram a evoluir como profissionais e pessoas.
 - **Débora** — obrigado por acreditar no projeto, ajudar no pitch e viabilizar as aulas de AWS que levaram a Florável para a nuvem.
@@ -363,7 +363,6 @@ Mais do que um projeto de tecnologia, o **Florável** marcou um dos momentos mai
 - **Bigode** *(Mentor)* — obrigado pelas diversas calls e dicas que foram extremamente importante para a construção do projeto e forma como moldamos ele.
 - **Vanessa** *(Mentora)* — agradecemos pelo tempo, dedicação e atenção em cada mentoria. Seus feedbacks, orientações e sua visão foram essenciais
   
-(https://linktr.ee/floraveloficial)
 <p align="center">
   <em>Levaremos o aprendizado e o orgulho de ter vivido essa jornada no Instituto PROA para toda a vida.</em>
 </p>
@@ -371,5 +370,5 @@ Mais do que um projeto de tecnologia, o **Florável** marcou um dos momentos mai
 ---
 
 <p align="center">
-  **<b>Florável — Para que nenhuma mãe floresça sozinha.</b>**
+  <b>Florável — Para que nenhuma mãe floresça sozinha.</b>
 </p>
