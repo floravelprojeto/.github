@@ -13,11 +13,11 @@
 </p>
 
 <p align="center">
-  <a href="https://www.floravel.com.br"><strong>🌐 Plataforma</strong></a> &nbsp;·&nbsp;
-  <a href="https://mae.floravel.com.br"><strong>🤱 Espaço da Mãe</strong></a> &nbsp;·&nbsp;
-  <a href="https://psicologo.floravel.com.br"><strong>🩺 Portal do Terapeuta</strong></a> &nbsp;·&nbsp;
-  <a href="https://rh.floravel.com.br"><strong>🏢 Dashboard RH</strong></a> &nbsp;·&nbsp;
-  <a href="https://linktr.ee/floraveloficial"><strong>🔗 Linktree</strong></a>
+  <a href="https://www.floravel.com.br"><strong>Plataforma</strong></a> &nbsp;·&nbsp;
+  <a href="https://mae.floravel.com.br"><strong>Espaço da Mãe</strong></a> &nbsp;·&nbsp;
+  <a href="https://psicologo.floravel.com.br"><strong>Portal do Terapeuta</strong></a> &nbsp;·&nbsp;
+  <a href="https://rh.floravel.com.br"><strong>Dashboard RH</strong></a> &nbsp;·&nbsp;
+  <a href="https://linktr.ee/floraveloficial"><strong>Linktree</strong></a>
 </p>
 
 ---
