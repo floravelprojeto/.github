@@ -503,7 +503,7 @@ Mais do que um projeto de tecnologia, o **Florável** marcou um dos momentos mai
 - **Cláudia** *(Professora de Projeto)* — obrigado pela condução humana e organizada durante toda a jornada até a entrega final no Demo Day.
 
 <p align="center">
-  <em>Levaremos o aprendizado e o orgulho de ter vivido essa jornada no Instituto PROA para toda a vida.</em> 🌸💚
+  <em>Levaremos o aprendizado e o orgulho de ter vivido essa jornada no Instituto PROA para toda a vida.</em>
 </p>
 
 ---
